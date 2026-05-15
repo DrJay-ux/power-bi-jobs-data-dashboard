@@ -6,7 +6,7 @@ Data enthusaits!This repository is a collection of power bi dashboards I've deve
 Explore the dashboards below.Each has its own dedicated README with more details on the build process and specific features.
 
 ## Data Dashboard(v1-comprehensive Exploration)
-link dashboard v1
+Project_1(https://github.com/DrJay-ux/Project-1)
 ** Key Power BI Skills Utilized
 - Dashboard Layout & Design
 - Power Query(ETL & Data Shaping)
@@ -20,3 +20,4 @@ buttons and bookmarks for page navigation
 - Drill-Through Functionality
 
 !Project_1(https://github.com/DrJay-ux/Project-1)
+!Project_2(https://github.com/DrJay-ux/Power-BI-Project-2)

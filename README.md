@@ -8,15 +8,15 @@ Explore the dashboards below.Each has its own dedicated README with more details
 ## Data Dashboard(v1-comprehensive Exploration)
 link dashboard v1
 ** Key Power BI Skills Utilized
--Dashboard Layout & Design
--Power Query(ETL & Data Shaping)
--Basic Data modeling(Table Relationship)
--Implicit measures & Standard aggregations
--Core charts(bar,line,area,coloumn)
--Map visualition for geospatial Data
--KPI cards & Detailed data tables
--interacctive slicers for filtering
+- Dashboard Layout & Design
+- Power Query(ETL & Data Shaping)
+- Basic Data modeling(Table Relationship)
+- Implicit measures & Standard aggregations
+- Core charts(bar,line,area,coloumn)
+- Map visualition for geospatial Data
+- KPI cards & Detailed data tables
+- interacctive slicers for filtering
 buttons and bookmarks for page navigation
--Drill-Through Functionality
+- Drill-Through Functionality
 
 link
